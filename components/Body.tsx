@@ -29,7 +29,7 @@ const positions = [
 
 const Body = () => {
   return (
-    <View>
+    <View style={styles.container}>
       <Text>Dolgozók</Text>
         <FlatList
             data={employees}
@@ -61,24 +61,59 @@ const Body = () => {
 export default Body
 
 const styles = StyleSheet.create({
+    container: {
+        backgroundColor: 'lightblue',
+        paddingHorizontal: 20,
+        flex: 1,
+    },
     itemView: {
         flexDirection: 'row',
+        backgroundColor: 'white',
+        borderWidth: 1,
+        borderStyle: 'solid',
+        borderColor: 'black',
+        borderRadius: 8,
+        padding: 15,
+        margin: 5,
+
     },
     infoBlock: {
-        margin: 5,
+        marginRight: 10,
+
     },
     metaRow: {
         flexDirection: 'row',
+        alignItems: 'center'
     },
-    name: {},
+    name: {
+        fontSize: 18,
+        fontWeight: 'bold',
+    },
     salaryBox: {
         margin: 5,
         flexDirection: 'row',
+        backgroundColor: 'aliceblue',
+        borderColor: 'black',
+        borderStyle: 'dashed',
+        borderWidth: 1,
+        borderRadius: 8,
+        paddingVertical: 16,
+        paddingHorizontal: 10,
     },
     salaryValue: {},
     salaryCurrency: {},
-    position: {},
-    dot: {},
-    city: {},
+    position: {
+        color: 'darkred',
+        fontSize: 15,
+    },
+    dot: {
+        marginHorizontal: 5,
+        fontSize: 15,
+    },
+    city: {
+        color: 'darkslategrey',
+        fontSize: 15,
+
+    },
 
 })
