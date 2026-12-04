@@ -75,19 +75,45 @@ const styles = StyleSheet.create({
         borderRadius: 8,
         padding: 15,
         margin: 5,
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        shadowColor: 'violet',
+        shadowRadius: 5,
+
 
     },
     infoBlock: {
         marginRight: 10,
+        borderWidth: 1,
+        borderStyle: 'dashed',
+        borderColor: 'black',
+        borderRadius: 8,
+        paddingHorizontal: 10,
+        paddingVertical: 15,
+        backgroundColor: 'aliceblue'
 
     },
     metaRow: {
         flexDirection: 'row',
-        alignItems: 'center'
+        alignItems: 'center',
+        borderWidth: 1,
+        borderStyle: 'dotted',
+        borderColor: 'black',
+        // borderRadius: 8,
+        margin: 3,
+        padding: 3,
+        marginTop: 12
     },
     name: {
         fontSize: 18,
         fontWeight: 'bold',
+        borderWidth: 1,
+        borderStyle: 'dotted',
+        borderColor: 'black',
+        // borderRadius: 8,
+        margin: 3,
+        padding: 3,
+        
     },
     salaryBox: {
         margin: 5,
@@ -97,11 +123,19 @@ const styles = StyleSheet.create({
         borderStyle: 'dashed',
         borderWidth: 1,
         borderRadius: 8,
-        paddingVertical: 16,
+        paddingVertical: 34,
         paddingHorizontal: 10,
+        
     },
-    salaryValue: {},
-    salaryCurrency: {},
+    salaryValue: {
+        fontSize: 20,
+        fontWeight: 'bold',
+        
+    },
+    salaryCurrency: {
+        fontSize: 15,
+        margin: 5,
+    },
     position: {
         color: 'darkred',
         fontSize: 15,
