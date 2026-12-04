@@ -36,10 +36,20 @@ const Body = () => {
             renderItem={({item}) => (
                 <View style={styles.itemView}>
                     <View style={styles.infoBlock}>
-                        <Text>info</Text>
+                        <Text style={styles.name}>{item.name}</Text>
+                        <View style={styles.metaRow}>
+                            <Text style={styles.position}>
+                                {positions[item.positionId].name ?? `${item.positionId}`}
+                            </Text>
+                            <Text style={styles.dot}>•</Text>
+                            <Text style={styles.city}>{item.city}</Text>
+
+
+                        </View>
                     </View>
                     <View style={styles.salaryBox}>
-                        <Text>salary</Text>
+                        <Text style={styles.salaryValue}>{item.salary}</Text>
+                        <Text style={styles.salaryCurrency}>LTC</Text>
                     </View>
                 </View>
             )}
@@ -51,7 +61,24 @@ const Body = () => {
 export default Body
 
 const styles = StyleSheet.create({
-    itemView: {},
-    infoBlock: {},
-    salaryBox: {},
+    itemView: {
+        flexDirection: 'row',
+    },
+    infoBlock: {
+        margin: 5,
+    },
+    metaRow: {
+        flexDirection: 'row',
+    },
+    name: {},
+    salaryBox: {
+        margin: 5,
+        flexDirection: 'row',
+    },
+    salaryValue: {},
+    salaryCurrency: {},
+    position: {},
+    dot: {},
+    city: {},
+
 })
